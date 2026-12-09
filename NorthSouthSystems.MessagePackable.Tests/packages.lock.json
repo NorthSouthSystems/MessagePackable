@@ -181,16 +181,16 @@
       "northsouthsystems.messagepackable": {
         "type": "Project",
         "dependencies": {
-          "Nerdbank.MessagePack": "[1.4.104, )",
+          "Nerdbank.MessagePack": "[1.4.108, )",
           "NorthSouthSystems.Text": "[8.0.1, )",
           "System.IO.Hashing": "[11.0.1, )"
         }
       },
       "Nerdbank.MessagePack": {
         "type": "CentralTransitive",
-        "requested": "[1.4.104, )",
-        "resolved": "1.4.104",
-        "contentHash": "+cRgY8dL0AY0jJPTDfDE9EWBiqDFPd3kCSOSxYv0n/6JB6vj2T95c9c+4OcDFaPiGSCSAHsSpa0KZ28mlip/DQ==",
+        "requested": "[1.4.108, )",
+        "resolved": "1.4.108",
+        "contentHash": "X5L8X7GQ/f3bYaxwuB4vT/ZdlshFjnNMllVcsest861RZ5AYr+Q6b5TpLbqIdgUOj60ejy+IQCaNn02zI8SM5A==",
         "dependencies": {
           "Microsoft.VisualStudio.Validation": "17.13.22",
           "PolyType": "1.4.1"
