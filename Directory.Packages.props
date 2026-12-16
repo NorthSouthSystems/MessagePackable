@@ -14,7 +14,7 @@
         <PackageVersion Include="Nerdbank.MessagePack" Version="1.4.108" />
         <PackageVersion Include="NorthSouthSystems.Opinions.BCL" Version="12.0.97-beta" />
         <PackageVersion Include="NorthSouthSystems.Text" Version="8.0.1" />
-        <PackageVersion Include="NuGet.Protocol" Version="8.0.0" />
+        <PackageVersion Include="NuGet.Protocol" Version="8.0.1" />
         <PackageVersion Include="System.IO.Hashing" Version="$(DotNetVersion)" />
         <PackageVersion Include="xunit.v3" Version="4.0.4" />
 
